@@ -7,7 +7,7 @@
 ###
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sessizleylek&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=dracula&hide_border=false&order=2" height="150" onerror="this.style.display='none'" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=SessizLeylek&layout=compact&langs_count=8&theme=radical)](https://github-stats-extended.vercel.app/api/top-langs?username=SessizLeylek&layout=compact&langs_count=8&theme=radical" onerror="this.style.display='none'" />
 </div>
 
 ###
