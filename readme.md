@@ -7,7 +7,7 @@
 ###
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=SessizLeylek&layout=compact&langs_count=8&theme=radical)](https://github-stats-extended.vercel.app/api/top-langs?username=SessizLeylek&layout=compact&langs_count=8&theme=radical" onerror="this.style.display='none'" />
+    <img src="https://ghstats.dev/api/langs?username=SessizLeylek&theme=midnight&max_langs=6" alt="Top Languages" />
 </div>
 
 ###
