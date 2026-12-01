@@ -5,11 +5,11 @@
 <p align="center">I am a student in Istanbul Techincal University who is interested in programming and mostly with video game development since 10 years old..</p>
 
 ###
-
+<!--
 <div align="center">
     <img src="https://ghstats.dev/api/langs?username=SessizLeylek&theme=midnight&max_langs=6" alt="Top Languages" />
 </div>
-
+-->
 ###
 
 <div align="center">
