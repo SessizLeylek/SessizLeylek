@@ -2,15 +2,16 @@
 
 ###
 
-<p align="center">I am a student in Istanbul Techincal University who is interested in programming and mostly with video game development since 10 years old..</p>
+<p align="center">I am a student in Istanbul Techincal University who is interested in video game development and systems programming since 10 years old..</p>
 
-###
 <!--
 <div align="center">
     <img src="https://ghstats.dev/api/langs?username=SessizLeylek&theme=midnight&max_langs=6" alt="Top Languages" />
-</div>
+<div align="center">
 -->
-###
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SessizLeylek&theme=default&show_icons=true&hide_border=true&layout=compact" alt="SessizLeylek's GitHub Stats" />
+<div align="center">
 
 <div align="center">
   <a href="https://www.youtube.com/@kursatkuyumcu"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="youtube logo"  /></a>
